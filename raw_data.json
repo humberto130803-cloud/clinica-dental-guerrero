@@ -1,0 +1,90 @@
+{
+  "google": {
+    "name": "Clínica Dental Guerrero",
+    "category": "Clínica dental en el distrito de Chepo",
+    "address": "C. Córdoba, Chepo, Provincia de Panamá",
+    "phone": "296-7500",
+    "website": "",
+    "hours": {
+      "lunes": "8 a.m.–3 p.m.",
+      "martes": "8 a.m.–3 p.m.",
+      "miércoles": "8 a.m.–3 p.m.",
+      "jueves": "8 a.m.–3 p.m.",
+      "viernes": "8 a.m.–3 p.m.",
+      "sábado": "Cerrado",
+      "domingo": "Cerrado"
+    },
+    "rating": "3.2",
+    "review_count": "211",
+    "reviews": [
+      {
+        "name": "Antonio Zhong",
+        "stars": "1",
+        "text": ""
+      },
+      {
+        "name": "Kiamsimko",
+        "stars": "1",
+        "text": ""
+      },
+      {
+        "name": "Luis Becerra",
+        "stars": "1",
+        "text": "El viejo no es un odontólogo, es un usurpador el viejo grosero no sabe administrar la anestesia. Deberían demandarlo"
+      },
+      {
+        "name": "Tony Stark",
+        "stars": "1",
+        "text": "A mi me hicieron varios puentes. Yo estoy desquiciado con los dolores y problemas que me están dando. Horrible. Mejor no haber hecho nada."
+      },
+      {
+        "name": "Ilka Gisela González",
+        "stars": "5",
+        "text": "Súper atención profesional , la limpieza es profunda y se toma su tiempo.Responsabilidad…..la idoneidad está a la vista ."
+      },
+      {
+        "name": "Gabriela Madrid",
+        "stars": "5",
+        "text": "Coloca el cursor sobre el botón para reaccionar"
+      },
+      {
+        "name": "Darisnel Gonzalez",
+        "stars": "1",
+        "text": ""
+      },
+      {
+        "name": "Daniel Muñoz",
+        "stars": "5",
+        "text": ""
+      },
+      {
+        "name": "Paulo Antonio",
+        "stars": "5",
+        "text": ""
+      },
+      {
+        "name": "Laurin W",
+        "stars": "5",
+        "text": ""
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\google_photo_1.jpg",
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\google_photo_2.jpg",
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\google_photo_3.jpg",
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\google_photo_4.jpg",
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\google_photo_5.jpg",
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\google_photo_6.jpg",
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\google_photo_7.jpg",
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\google_photo_8.jpg"
+    ],
+    "resolved_url": "https://www.google.com/search?client=opera-gx&sca_esv=b5143ed2853990e4&cs=0&output=search&kgmid=/g/11clvnlxkh&q=Cl%C3%ADnica+Dental+Guerrero&shem=epsdc,shrtsdl&shndl=30&source=sh/x/loc/uni/m1/1&kgs=f20d8a8a8fa0ac74&utm_source=epsdc,shrtsdl,sh/x/loc/uni/m1/1&sei=Z3CuafnOL_qOwbkP85i2yQk",
+    "logo": "C:\\Users\\humbe\\selling websites\\_temp_assets\\logo.jpg"
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-09T02:03:20.682586"
+}
